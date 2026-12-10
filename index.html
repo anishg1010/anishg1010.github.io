@@ -297,7 +297,7 @@
 
   <section class="stats" aria-label="At a glance">
     <div class="wrap">
-      <div class="stat"><div class="n" data-count="9">9</div><div class="l">AI / ML projects built</div></div>
+      <div class="stat"><div class="n" data-count="10">10</div><div class="l">AI / ML projects built</div></div>
       <div class="stat"><div class="n" data-count="7">7</div><div class="l">Certifications · NVIDIA, SAS, AWS</div></div>
       <div class="stat"><div class="n" data-count="8.14" data-dec="2">8<b>.</b>14</div><div class="l">B.E. CGPA · First-Class Distinction</div></div>
       <div class="stat"><div class="n" style="font-size:clamp(24px,3.6vw,34px)">M.Sc.</div><div class="l">Data Science &amp; AI · in progress</div></div>
@@ -308,7 +308,7 @@
     <div class="wrap">
       <div class="shead">
         <div><div class="eyebrow">01 — Selected work</div><h2>Projects I can walk through and defend</h2></div>
-        <div class="idx mono"><span id="count">9</span> / 9 shown</div>
+        <div class="idx mono"><span id="count">10</span> / 10 shown</div>
       </div>
       <div class="filters" role="group" aria-label="Filter projects">
         <button data-f="all" aria-pressed="true">All</button>
@@ -321,8 +321,16 @@
           <div class="tag">RAG · Multi-agent</div>
           <h3>SRH University AI Copilot</h3>
           <div class="stack">Python · FastAPI · Qdrant · BGE-M3 · Ollama · Docker · React</div>
-          <p>AI Engineer on SRH's self-hosted, bilingual, citation-grounded RAG assistant for lecturers (team of 4). I drive the Teaching Innovation Agent and the retrieval pipeline: hybrid search over Qdrant with cross-encoder reranking, local LLMs, fail-closed behaviour and per-source citations.</p>
+          <p>AI Engineer on SRH's self-hosted, bilingual, citation-grounded RAG assistant for lecturers (team of 4). I drove the Teaching Innovation Agent and the retrieval pipeline: hybrid search over Qdrant with cross-encoder reranking, local LLMs, fail-closed behaviour and per-source citations.</p>
           <div class="metrics"><span>Self-hosted LLMs</span><span>EN / DE</span><span>Trust-by-design</span></div>
+        </article>
+        <article class="card" data-cat="cv" tabindex="0">
+          <div class="tag">Computer Vision · Full-Stack</div>
+          <h3>Annotrix: AI-Assisted Image Annotation</h3>
+          <div class="stack">YOLO11 · SAM · YOLOE · FastAPI · React · PyTorch · Docker</div>
+          <p>Full-stack web app that speeds up image labelling for any domain by putting detection and segmentation in the loop: YOLO11 auto-suggests boxes, SAM turns a click into a mask, YOLOE labels anything zero-shot, and you can fine-tune a detector on your own labels. Built from scratch.</p>
+          <div class="metrics"><span>mAP 0.44 → 0.955</span><span>In-app fine-tuning</span><span>HF model + dataset</span></div>
+          <div class="foot"><a href="https://github.com/anishg1010/Annotrix" target="_blank" rel="noopener">View code <span class="arr">↗</span></a></div>
         </article>
         <article class="card" data-cat="cv" tabindex="0">
           <div class="tag">Deep Learning · Remote Sensing</div>
@@ -523,8 +531,12 @@
 
   /* case-study modal */
   var DETAILS={
+    "Annotrix: AI-Assisted Image Annotation":{stack:"Ultralytics YOLO11 · SAM / MobileSAM / SAM 2.1 · YOLOE · FastAPI · React · Konva · PyTorch · Docker",code:"https://github.com/anishg1010/Annotrix",bullets:[
+      "Built from scratch a general-purpose, full-stack web app (React + Konva, FastAPI, SQLite, Docker) that speeds up image labelling for any domain: YOLO11 auto-suggests boxes, MobileSAM / SAM 2.1 turn one click into a precise mask, YOLOE detects any typed label zero-shot, and it exports COCO / YOLO / YOLO-seg.",
+      "Added in-app fine-tuning (train a detector on the project's own labels, with live validation mAP) and benchmarked on two domains: African Wildlife mAP@0.5 rose from 0.44 (COCO) to 0.955; fine-grained car parts from 0.02 zero-shot to 0.87 on an NVIDIA H200 GPU.",
+      "Published a fine-tuned model and a labelled dataset on Hugging Face, and ran a manual-vs-assisted effort study. AI Vision module (SRH), individual project; AI coding assistants used for parts of the build."]},
     "SRH University AI Copilot":{stack:"Python · FastAPI · Qdrant · BGE-M3 · Ollama · Keycloak · PostgreSQL · Docker · React",code:"",bullets:[
-      "Official M.Sc. Collaborative Industry Project (team of 4). I drive the Teaching Innovation Agent, its agent logic and pedagogical system prompts, and contribute to the shared orchestrator and retrieval pipeline.",
+      "Official M.Sc. Collaborative Industry Project (team of 4). I drove the Teaching Innovation Agent, its agent logic and pedagogical system prompts, and contributed to the shared orchestrator and retrieval pipeline.",
       "Governed stack: a React teaching workbench, FastAPI, hybrid retrieval over Qdrant (BGE-M3 embeddings, RRF fusion, cross-encoder reranking), local LLMs via Ollama, Keycloak auth and PostgreSQL, all in Docker.",
       "Trust-by-design: fail-closed behaviour, per-source citations, governed streaming and a ‘never grade, never invent policy’ guardrail."]},
     "SAR-only Land-Cover Monitoring":{stack:"PyTorch · segmentation-models-pytorch · Google Earth Engine · NVIDIA H200",code:"https://github.com/anishg1010/SAR-LULC-Monitor",bullets:[
@@ -596,7 +608,7 @@
   /* rotating status line */
   if(!reduce){
     var msgs=["Open to a 6-month AI / ML internship from Nov 2026",
-      "Currently: building SAR deep-learning segmentation pipelines",
+      "Currently: building computer-vision tooling (Annotrix: detection, segmentation, fine-tuning) and agentic AI systems",
       "Shipping a citation-grounded RAG assistant at SRH University",
       "Keen on medical-imaging & computer-vision AI"];
     var st=document.getElementById('statusTxt'),mi=0;
